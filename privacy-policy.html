@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Read top-casinos-ireland.com’s Privacy Policy to learn how we collect, use, and protect your data when visiting our site." />
+  <title>Privacy Policy | top-casinos-ireland.com</title>
+  
+  <!-- favicon here -->
+  <link rel="icon" href="./images/favicon.ico">
+  
+  <style>
+    /* ====== GLOBAL STYLES ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: white;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #ffd700;
+    }
+    .logo-icon {
+      font-size: 24px;
+    }
+    nav {
+      display: flex;
+      gap: 30px;
+      flex-grow: 1;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      display: block;
+      margin-left: auto;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    .age-badge {
+  background: #fff;
+  padding: 5px;
+  border-radius: 5px;
+}
+.age-badge img {
+    width: 50px;
+    display: block;
+}
+
+
+    /* ====== MAIN SECTION ====== */
+    section.privacy-section {
+      background: white;
+      padding: 80px 0;
+    }
+    section.privacy-section h1 {
+      text-align: center;
+      font-size: 38px;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+    section.privacy-section h2 {
+      color: #0f9b8e;
+      margin-top: 35px;
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+    section.privacy-section p {
+      margin-bottom: 15px;
+      line-height: 1.8;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: #1a1a2e;
+      color: white;
+      padding: 50px 0 20px;
+    }
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-section h3 {
+      color: #ffd700;
+      margin-bottom: 20px;
+    }
+    .footer-links {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #ecf0f1;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover {
+      color: #ffd700;
+    }
+    .org-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .org-logo {
+      background: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+      font-size: 12px;
+      color: #1a1a2e;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #2c3e50;
+      color: #95a5a6;
+    }
+
+    /* ====== MODAL ====== */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      align-items: center;
+      justify-content: center;
+    }
+    .modal.active {
+      display: flex;
+    }
+    .modal-content {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 500px;
+      text-align: center;
+    }
+    .modal-content h2 {
+      color: #e74c3c;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+    .modal-buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+    .modal-btn {
+      padding: 12px 30px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .modal-btn:hover {
+      transform: scale(1.05);
+    }
+    .btn-confirm {
+      background: #27ae60;
+      color: white;
+    }
+    .btn-decline {
+      background: #e74c3c;
+      color: white;
+    }
+
+    /* ====== COOKIE BANNER ====== */
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      display: none;
+      z-index: 999;
+    }
+    .cookie-banner.active {
+      display: block;
+    }
+    .cookie-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .cookie-link {
+      color: #ffd700;
+    }
+    .cookie-btn {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .logo {
+        font-size: 18px;
+      }
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+      .header-content {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      section.privacy-section h1 {
+        font-size: 30px;
+      }
+    }
+    /* Disclaimer Banner at Top */
+        .disclaimer-banner {
+            background: #2c3e50;
+            padding: 12px 0;
+            text-align: center;
+            font-size: 13px;
+            color: #ecf0f1;
+        }
+
+  </style>
+</head>
+
+<body>
+ <!-- Disclaimer Banner at Top -->
+    <div class="disclaimer-banner">
+        <div class="container">
+            Gambling and betting carry risks, including debt and addiction. For assistance, contact: GamblingCare.ie: 1800 936 725, Problem Gambling Ireland: 089 241 5401, Dunlewey Addiction Services: 1800 936 725. Always gamble responsibly and within your means.
+        </div>
+    </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="./index.html" class="logo" style="text-decoration: none;">
+            <img style="width: 120px;" src="./images/logo11.png" alt="logo">
+        </a>
+        <nav>
+          <a href="./index.html" style="color: #fff;">Home</a>
+        </nav>
+
+      <div class="age-badge"><img src="https://cloverbetting.com/wp-content/uploads/2024/07/eighteen_plus_black3-1.png" alt=""></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRIVACY POLICY CONTENT -->
+  <section class="privacy-section">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p><strong>Last updated:</strong> October 20, 2025</p>
+
+      <p><a href="top-casinos-ireland.com">top-casinos-ireland.com</a> respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website.</p>
+
+      <h2>Information We Collect</h2>
+      <p>We may collect non-personal information such as browser type, device, pages visited, and duration of visits. This helps us improve our site’s performance and user experience.</p>
+
+      <h2>Use of Cookies</h2>
+      <p>We use cookies to personalize content, analyze traffic, and improve functionality. You can manage or delete cookies in your browser settings at any time.</p>
+
+      <h2>Third-Party Links</h2>
+      <p>Our website contains links to external casino sites. We are not responsible for their content or privacy practices. Please review their policies before sharing personal information.</p>
+
+      <h2>Data Protection</h2>
+      <p>We take reasonable security measures to protect your data from unauthorized access or misuse. However, please note that no internet transmission is 100% secure.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please reach out via our contact page.</p>
+    </div>
+  </section>
+
+ 
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="./index.html" class="logo" style="text-decoration: none;">
+                        <img style="width: 120px;" src="./images/logo11.png" alt="logo">
+                    </a>
+
+                    <p style="margin: 15px 0;"><a href="top-casinos-ireland.com" style="color: #fff;">top-casinos-ireland.com</a> provides independent reviews and information about online casinos operating in Ireland. We promote responsible gambling practices.</p>
+                  
+                  <div class="age-badge" style="width: fit-content; margin: 10px 0 ;"><img src="https://cloverbetting.com/wp-content/uploads/2024/07/eighteen_plus_black3-1.png" alt=""></div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Home</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Support Organizations</h3>
+                    <div class="org-logos">
+                        <a href="https://www.gbga.gi" target="_blank" rel="noopener noreferrer" class="org-logo"><img style="width: 100px;" src="./images/GBGA-2560-trans.webp" alt=""></a>
+                        <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer" class="org-logo" style="background-color: transparent;"><img style="width: 150px;" src="./images/GamblingCare-w.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 <a href="top-casinos-ireland.com" style="color: #fff;">top-casinos-ireland.com</a>. All rights reserved. Gamble responsibly. 18+ only.</p>
+                <p style="margin-top: 10px; font-size: 12px;">It is your responsibility to ensure that you are legally permitted to participate in online gambling within your country or jurisdiction.</p>
+            </div>
+        </div>
+    </footer>
+
+
+  <script>
+    
+  </script>
+</body>
+</html>
